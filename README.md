@@ -8,7 +8,7 @@ I'm passionate about the intersection of **Frontend Engineering, Platform, Devel
 - 👩‍💻 Lead engineering initiatives, architecture, and product development.
 - 🧑‍🏫 Mentor engineers and help teams grow.
 - 🤖 Explore AI-assisted development, agents, and better engineering workflows.
-- ♿ Advocate for accessibility and inclusive design.
+- ♿ Champion for accessibility and inclusive design.
 - 🎤 Speak at conferences and share what I learn with the community.
 - 😺 Advocate for more cats on the internet.
 
