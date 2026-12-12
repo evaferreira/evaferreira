@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Eva 👋
 
-<!--
-**evaferreira/evaferreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineering leader and Google Developer Expert with 15+ years of experience building products, growing teams, and making the web a better place for all.
 
-Here are some ideas to get you started:
+I'm passionate about the intersection of **Frontend Engineering, Platform, Developer Experience, Accessibility, and AI-enabled development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- 👩‍💻 Lead engineering initiatives, architecture, and product development.
+- 🧑‍🏫 Mentor engineers and help teams grow.
+- 🤖 Explore AI-assisted development, agents, and better engineering workflows.
+- ♿ Advocate for accessibility and inclusive design.
+- 🎤 Speak at conferences and share what I learn with the community.
+- 😺 Advocate for more cats on the internet.
+
+### Beyond the code
+- Google Developer Expert since 2018.
+- International keynote speaker and technical educator.
+- Former university professor and conference organizer.
+- Always curious about how technology can make people's lives better.
+
+📍 Based in Argentina · Working remotely with teams around the world.
+
+[LinkedIn](https://linkedin.com/in/mariaevangelinaferreira)
